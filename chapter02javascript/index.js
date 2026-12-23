@@ -9,7 +9,7 @@ var email = "javeriayasin@gmail.com";
 var book = "A smarter way to learn javascript";
 document.write("Yah! I can write HTML Content Through JS");
 
-alert(message);
+alert(message);``
 alert(" Hi! My name is " + studentname);
 alert(" I am " + age);
 alert(" I am a " + qualification);
